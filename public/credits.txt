@@ -5,3 +5,4 @@ Quran recitation streamed from https://everyayah.com/ • Mishary Rashid Alafasy
 Picture cues are Twemoji by Twitter and contributors, unchanged, CC BY 4.0 https://github.com/twitter/twemoji
 Icons by Lucide contributors, see LUCIDE.txt. Nunito and Noto Naskh Arabic by their respective font authors, see NUNITO.txt and OFL.txt.
 Hausa prompts and isolated Arabic teaching examples are synthetic Google Translate speech samples for this prototype. Quran recitations come from human reciters. Optional AI responses use OpenAI.
+Full-surah mode streams original recitations from https://www.mp3quran.net/ . Namiji uses pitch and formant conversion of the synthetic teaching prompts. Mace plays the original teaching voice. No Quran recitation is voice converted.
