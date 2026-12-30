@@ -1,4 +1,5 @@
 'use strict'
+const APP_VERSION='1.1.0'
 const $=s=>document.querySelector(s), main=$('main'), dialog=$('dialog'), audio=$('audio')
 const icon=n=>n?'<i data-lucide="'+n+'"></i>':''
 const btn=(label,action,ic='',style='light')=>`<button class="${style}" onclick="${action}">${icon(ic)}${label}</button>`
@@ -196,7 +197,7 @@ function home(){
  let completed=p?.level||0,total=levels.flat().length,seen=Object.keys(p?.done||{}).length
  const percent=Math.round((seen+completed*3+Object.values(p?.round||{}).reduce((a,b)=>a+b,0))/(total+18)*100)
  const msg=completed===6?'Alhamdulillah! Ka kammala darussa.':seen?'Madalla! Ka ci gaba da ƙoƙari.':'Ka yi karatu kaɗan kullum.'
- main.innerHTML=`<div class="top"><section class="hero"><span class="tag">KOYON ALƘUR’ANI</span><h1>${p?'Sannu, '+esc(p.name)+'!':'Barka da zuwa!'}</h1><p>${completed===6?'Mu sake dubawa':titles[completed]+' • Darasi na '+(completed+1)}</p>${btn(completed===6?'Sake dubawa':seen?'Ci gaba':'Fara koyo','go(1)','play','')}</section>
+ main.innerHTML=`<div class="top"><section class="hero"><span class="tag">KOYON ALƘUR’ANI • v${APP_VERSION}</span><h1>${p?'Sannu, '+esc(p.name)+'!':'Barka da zuwa!'}</h1><p>${completed===6?'Mu sake dubawa':titles[completed]+' • Darasi na '+(completed+1)}</p>${btn(completed===6?'Sake dubawa':seen?'Ci gaba':'Fara koyo','go(1)','play','')}</section>
  <section class="card center progress"><h3>Ci gabanka</h3><div class="ring" style="--p:${percent}%"><b>${percent}%</b></div><div>${completed} / 6 matakai<br><small>${seen} / ${total} katuna</small></div></section></div>
  ${settingsBar()}<div class="teacher row"><div class="badge">${icon('audio-lines')}</div><div><h3>Ustaz Yahuza Bamba</h3><p>${msg}</p></div>${speakBtn(!p?'welcome2':completed===6?'done':seen?'yes':'tip','<span class="hideSmall">Saurara</span><span class="sr">Ji</span>')}</div>
  ${row('<h2>Darussa</h2><small>Matakai 6</small>','spread')}
@@ -204,7 +205,7 @@ function home(){
  <footer>IMAM YAHUZA BAMBA • ${btn('Bayani','about()','info','icon')}</footer>`
  refresh()
 }
-function about(){modal('<p>Imam Yahuza Bamba • Ustaz Yahuza</p><p>Muryoyin darasi na kwamfuta ne. Ka tabbatar da lafazi da tajwidi wajen malami.</p><p>Alƙur’ani • <a href="credits.txt">Madogara</a></p>')}
+function about(){modal('<h2>Nur v'+APP_VERSION+'</h2><p>Imam Yahuza Bamba • Ustaz Yahuza</p><p>Muryoyin darasi na kwamfuta ne. Ka tabbatar da lafazi da tajwidi wajen malami.</p><p>Alƙur’ani • <a href="credits.txt">Madogara</a></p>')}
 function openLevel(n){
  if(n>(p?.level||0)){play('lock');notice('Ka fara da matakin da yake a buɗe.');return}
  if(!p){page=0;header();home();profile();return}

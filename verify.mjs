@@ -15,3 +15,7 @@ for(const icon of manifest.icons){
  assert.equal(png.readUInt32BE(16)+'x'+png.readUInt32BE(20),icon.sizes)
 }
 console.log('Verified installation icon dimensions and male lesson clips.')
+const version=JSON.parse(fs.readFileSync('package.json')).version
+const app=fs.readFileSync('public/app.js','utf8')
+assert.ok(app.includes("const APP_VERSION='"+version+"'"),'Update APP_VERSION to match package.json')
+console.log('Verified Nur v'+version)
