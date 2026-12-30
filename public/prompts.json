@@ -1,0 +1,502 @@
+{
+ "welcome": [
+  "ha",
+  "Assalamu alaikum. Barka da zuwa. Ni ne Ustaz Yahuza Bamba. Danna maɓallin kore domin fara koyo."
+ ],
+ "name": [
+  "ha",
+  "Rubuta sunanka, ko danna makirufo ka faɗi sunanka. Sai ka danna shiga."
+ ],
+ "letters": [
+  "ha",
+  "Ka saurari sunan harafin. Ka maimaita shi sau uku. Sai ka danna gaba."
+ ],
+ "vowel": [
+  "ha",
+  "Fataha a sama tana ba da sautin a. Kasara a ƙasa tana ba da sautin i. Damma a sama tana ba da sautin u."
+ ],
+ "word": [
+  "ha",
+  "Ka saurari kalmar. Ka maimaita ta a hankali."
+ ],
+ "read": [
+  "ha",
+  "Mu fara daga dama zuwa hagu. Ka saurari ayar, sai ka bi a hankali."
+ ],
+ "memo": [
+  "ha",
+  "Ka saurari ayar sau uku. Ka ɓoye rubutun, ka karanta daga ƙwaƙwalwa."
+ ],
+ "quiz": [
+  "ha",
+  "Ka saurara. Wanne ne ka ji? Danna amsar da ta dace."
+ ],
+ "yes": [
+  "ha",
+  "Madalla! Ka yi daidai."
+ ],
+ "no": [
+  "ha",
+  "Ka sake saurara, ka sake gwadawa."
+ ],
+ "passq": [
+  "ha",
+  "Masha Allah! Ka ci jarrabawa. Ka ci gaba."
+ ],
+ "fail": [
+  "ha",
+  "Ka yi ƙoƙari. Ka sake gwadawa."
+ ],
+ "listen": [
+  "ha",
+  "Zaɓi sura da makaranci. Danna kunna domin sauraron karatu."
+ ],
+ "repeat": [
+  "ha",
+  "Ka saurari ayar. Danna makirufo, ka karanta ayar da kanka. Domin ba da umarni, ka danna umarni, ka ce gaba, baya, ko maimaita."
+ ],
+ "focus": [
+  "ha",
+  "Ka kunna yanayin kada a dame ni a wayarka, domin hana sanarwa yayin karatu."
+ ],
+ "join": [
+  "ha",
+  "Haruffa suna haɗuwa daga dama zuwa hagu. Ka duba yadda sifarsu take canzawa."
+ ],
+ "slow": [
+  "ha",
+  "Ka lura da alamar sukun. Babu wasali a wannan wurin. Idan ka ga shadda, ka ninka harafin."
+ ],
+ "retry": [
+  "ha",
+  "Ban ji sosai ba. Ka sake gwadawa a wurin da babu hayaniya."
+ ],
+ "approx": [
+  "ha",
+  "Wannan sautin Larabci ne. Ka saurara sosai, ka kwaikwaya."
+ ],
+ "done": [
+  "ha",
+  "Alhamdulillah! Ka kammala darussa. Ka ci gaba da maimaitawa kullum."
+ ],
+ "next": [
+  "ha",
+  "Danna gaba domin ci gaba."
+ ],
+ "review": [
+  "ha",
+  "Ka koma darasi ka sake saurara."
+ ],
+ "lock": [
+  "ha",
+  "Sai ka ci jarrabawar da ta gabata kafin ka ci gaba."
+ ],
+ "record": [
+  "ha",
+  "Ka saurari muryarka, ka kwatanta da karatun malami."
+ ],
+ "start": [
+  "ha",
+  "Ka danna fara jarrabawa. Ka saurari tambaya, sai ka zaɓi amsa."
+ ],
+ "ex0": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Albasa. Albasa."
+ ],
+ "ex1": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Biri. Biri."
+ ],
+ "ex2": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Tumatir. Tumatir."
+ ],
+ "ex4": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Jirgi. Jirgi."
+ ],
+ "ex7": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Doki. Doki."
+ ],
+ "ex9": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Rago. Rago."
+ ],
+ "ex10": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Zaki. Zaki."
+ ],
+ "ex11": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Saniya. Saniya."
+ ],
+ "ex12": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Shayi. Shayi."
+ ],
+ "ex19": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Fure. Fure."
+ ],
+ "ex21": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Kifi. Kifi."
+ ],
+ "ex22": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Littafi. Littafi."
+ ],
+ "ex23": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Mota. Mota."
+ ],
+ "ex24": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Noma. Noma."
+ ],
+ "ex25": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Hula. Hula."
+ ],
+ "ex26": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Wata. Wata."
+ ],
+ "ex27": [
+  "ha",
+  "Ka tuna da farkon sautin kalmar, Yatsa. Yatsa."
+ ],
+ "w19": [
+  "ha",
+  "Ƙofa"
+ ],
+ "w20": [
+  "ha",
+  "Ya rubuta"
+ ],
+ "w21": [
+  "ha",
+  "Haske"
+ ],
+ "w22": [
+  "ha",
+  "Sarki"
+ ],
+ "w23": [
+  "ha",
+  "Rana"
+ ],
+ "w24": [
+  "ha",
+  "Addini"
+ ],
+ "w25": [
+  "ha",
+  "Ɗaya"
+ ],
+ "w26": [
+  "ha",
+  "Safiya"
+ ],
+ "w27": [
+  "ha",
+  "Mutane"
+ ],
+ "w28": [
+  "ha",
+  "Sharri"
+ ],
+ "w29": [
+  "ha",
+  "Ya halitta"
+ ],
+ "long": [
+  "ha",
+  "Idan aka tsawaita sauti, ka ja shi a hankali. Ka saurari bambanci."
+ ],
+ "first": [
+  "ha",
+  "Alif na iya tsawaita sautin a. Hamza ce take fara sautin kalmar albasa."
+ ],
+ "hard": [
+  "ha",
+  "Ka saurara da kyau. Wace kati ce ta dace da abin da ka ji?"
+ ],
+ "last": [
+  "ha",
+  "Wace aya ce take zuwa bayan wannan? Ka saurara."
+ ],
+ "hint": [
+  "ha",
+  "Ka danna hoton domin jin kalmar Hausa."
+ ],
+ "end": [
+  "ha",
+  "Ka gama wannan sashe. Ka danna fara jarrabawa."
+ ],
+ "tip": [
+  "ha",
+  "Ka yi karatu kaɗan kullum. Da sannu za ka iya."
+ ],
+ "test": [
+  "ha",
+  "Ka karanta yanzu."
+ ],
+ "missing": [
+  "ha",
+  "Ba a samu sautin ba. Ka duba intanet ka sake gwadawa."
+ ],
+ "a0": [
+  "ar",
+  "أَلِف"
+ ],
+ "a1": [
+  "ar",
+  "بَاء"
+ ],
+ "a2": [
+  "ar",
+  "تَاء"
+ ],
+ "a3": [
+  "ar",
+  "ثَاء"
+ ],
+ "a4": [
+  "ar",
+  "جِيم"
+ ],
+ "a5": [
+  "ar",
+  "حَاء"
+ ],
+ "a6": [
+  "ar",
+  "خَاء"
+ ],
+ "a7": [
+  "ar",
+  "دَال"
+ ],
+ "a8": [
+  "ar",
+  "ذَال"
+ ],
+ "a9": [
+  "ar",
+  "رَاء"
+ ],
+ "a10": [
+  "ar",
+  "زَاي"
+ ],
+ "a11": [
+  "ar",
+  "سِين"
+ ],
+ "a12": [
+  "ar",
+  "شِين"
+ ],
+ "a13": [
+  "ar",
+  "صَاد"
+ ],
+ "a14": [
+  "ar",
+  "ضَاد"
+ ],
+ "a15": [
+  "ar",
+  "طَاء"
+ ],
+ "a16": [
+  "ar",
+  "ظَاء"
+ ],
+ "a17": [
+  "ar",
+  "عَيْن"
+ ],
+ "a18": [
+  "ar",
+  "غَيْن"
+ ],
+ "a19": [
+  "ar",
+  "فَاء"
+ ],
+ "a20": [
+  "ar",
+  "قَاف"
+ ],
+ "a21": [
+  "ar",
+  "كَاف"
+ ],
+ "a22": [
+  "ar",
+  "لَام"
+ ],
+ "a23": [
+  "ar",
+  "مِيم"
+ ],
+ "a24": [
+  "ar",
+  "نُون"
+ ],
+ "a25": [
+  "ar",
+  "هَاء"
+ ],
+ "a26": [
+  "ar",
+  "وَاو"
+ ],
+ "a27": [
+  "ar",
+  "يَاء"
+ ],
+ "a28": [
+  "ar",
+  "هَمْزَة"
+ ],
+ "a29": [
+  "ar",
+  "بَ"
+ ],
+ "a30": [
+  "ar",
+  "بِ"
+ ],
+ "a31": [
+  "ar",
+  "بُ"
+ ],
+ "a32": [
+  "ar",
+  "تَ"
+ ],
+ "a33": [
+  "ar",
+  "تِ"
+ ],
+ "a34": [
+  "ar",
+  "تُ"
+ ],
+ "a35": [
+  "ar",
+  "مَ"
+ ],
+ "a36": [
+  "ar",
+  "مِ"
+ ],
+ "a37": [
+  "ar",
+  "مُ"
+ ],
+ "a38": [
+  "ar",
+  "نَ"
+ ],
+ "a39": [
+  "ar",
+  "نِ"
+ ],
+ "a40": [
+  "ar",
+  "نُ"
+ ],
+ "a41": [
+  "ar",
+  "بَا"
+ ],
+ "a42": [
+  "ar",
+  "بِي"
+ ],
+ "a43": [
+  "ar",
+  "بُو"
+ ],
+ "a44": [
+  "ar",
+  "مِنْ"
+ ],
+ "a45": [
+  "ar",
+  "رَبِّ"
+ ],
+ "a46": [
+  "ar",
+  "قُلْ"
+ ],
+ "a47": [
+  "ar",
+  "بَابٌ"
+ ],
+ "a48": [
+  "ar",
+  "كَتَبَ"
+ ],
+ "a49": [
+  "ar",
+  "نُورٌ"
+ ],
+ "a50": [
+  "ar",
+  "مَلِكِ"
+ ],
+ "a51": [
+  "ar",
+  "يَوْمِ"
+ ],
+ "a52": [
+  "ar",
+  "دِينِ"
+ ],
+ "a53": [
+  "ar",
+  "أَحَدٌ"
+ ],
+ "a54": [
+  "ar",
+  "فَلَقِ"
+ ],
+ "a55": [
+  "ar",
+  "نَاسِ"
+ ],
+ "a56": [
+  "ar",
+  "شَرِّ"
+ ],
+ "a57": [
+  "ar",
+  "خَلَقَ"
+ ],
+ "welcome2": [
+  "ha",
+  "Assalamu alaikum. Barka da zuwa. Ni ne Ustaz Yahuza Bamba. Danna Fara koyo, sai ka sa sunanka."
+ ],
+ "tip2": [
+  "ha",
+  "Madalla! Danna Fara koyo domin fara darasi. Idan kana so ka ji karatun Alƙur’ani kawai, danna Sauraro."
+ ],
+ "alif": [
+  "ha",
+  "Wannan shi ne Alif. Yana iya tsawaita sautin a. Ka lura, hamza ce take fara kalmar albasa."
+ ],
+ "again": [
+  "ha",
+  "Ka saurara da kyau. Wane kati ne ya dace da sautin da ka ji?"
+ ],
+ "aboutmic": [
+  "ha",
+  "Danna muryata ka yi karatu. Idan ka gama, danna tsaya. Ka saurari muryarka, ka kwatanta da karatun malami."
+ ]
+}

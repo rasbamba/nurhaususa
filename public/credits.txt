@@ -1,0 +1,7 @@
+Nur • Koyon Alƙur’ani
+Quran Arabic text, unchanged from quran-json 3.1.2 by Risan Bagja Pradana.
+https://github.com/risan/quran-json • CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Quran recitation streamed from https://everyayah.com/ • Mishary Rashid Alafasy, Mahmoud Khalil Al-Husary and Muhammad Siddiq Al-Minshawi.
+Picture cues are Twemoji by Twitter and contributors, unchanged, CC BY 4.0 https://github.com/twitter/twemoji
+Icons by Lucide contributors, see LUCIDE.txt. Nunito and Noto Naskh Arabic by their respective font authors, see NUNITO.txt and OFL.txt.
+Hausa prompts and isolated Arabic teaching examples are synthetic Google Translate speech samples for this prototype. Quran recitations come from human reciters. Optional AI responses use OpenAI.

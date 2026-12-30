@@ -1,0 +1,22 @@
+<svg viewBox="0 0 510 290" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#063e42"/><stop offset=".62" stop-color="#298577"/><stop offset="1" stop-color="#edc97c"/></linearGradient>
+<linearGradient id="roof"><stop stop-color="#f8ce85"/><stop offset=".26" stop-color="#65b6a0"/><stop offset="1" stop-color="#076256"/></linearGradient>
+<pattern id="stars" width="97" height="71" patternUnits="userSpaceOnUse"><circle cx="10" cy="12" r="1.3" fill="#fff1bc"/><circle cx="45" cy="49" r=".8" fill="white"/><path d="M75 26l1 5 4 1-4 1-1 5-1-5-4-1 4-1z" fill="#ffdf94"/></pattern>
+<g id="tower"><path fill="#f3d9a1" d="M-9 0L-6-137H6L10 0"/><path fill="#c19d62" d="M0-137H6L10 0H0"/><path fill="#0b524e" d="M-7-137Q-8-145 0-160Q9-145 7-137M-13-111H13L8-102H-8M-11-132H11L7-127H-7M-2-118V-123Q0-128 2-123V-118Z"/></g>
+<path id="win" d="M-7 0V-21Q-7-28 0-33Q7-28 7-21V0" fill="#0d514e"/>
+<g id="dome"><path fill="url(#roof)" d="M-60 0C-72-47-13-55 0-78C13-55 72-47 60 0Z"/><path fill="none" stroke="#fdd68a" stroke-width="2" d="M0-75V-91M-64 0H64M-48 0Q-55-39 0-74M-27 0Q-33-40 0-74"/><circle cy="-89" r="3" fill="#ffe5a0"/><path fill="#ffe5a0" d="M0-105a6 6 0 1 0 6 6A7 7 0 1 1 0-105"/></g>
+</defs>
+<rect width="510" height="290" fill="url(#sky)"/><rect width="510" height="180" fill="url(#stars)"/>
+<path fill="#ffdfa1" d="M229 41a30 30 0 1 0 30 41A35 35 0 1 1 229 41"/>
+<path fill="#478c76" d="M0 204Q88 122 217 201T510 164V290H0"/>
+<path fill="#216b62" d="M0 224Q110 158 243 232T510 186V290H0"/>
+<use href="#tower" transform="translate(252 252) scale(1.02)"/><use href="#tower" transform="translate(427 252) scale(1.32)"/>
+<use href="#dome" transform="translate(275 211) scale(.65)"/><use href="#dome" transform="translate(406 211) scale(.65)"/>
+<path fill="#eaba7a" d="M225 210H456V280H225z"/>
+<use href="#dome" transform="translate(340 178)"/>
+<path fill="#ffe4ae" d="M278 180H402V273H278Z"/><path fill="#efc283" d="M356 180H402V273H356Z"/>
+<path fill="#0a534d" d="M317 270V232Q317 215 340 201Q363 215 363 232V270"/>
+<g transform="translate(0 247)"><use href="#win" x="244"/><use href="#win" x="265"/><use href="#win" x="297"/><use href="#win" x="382"/><use href="#win" x="416"/><use href="#win" x="437"/></g>
+<path fill="#0b504c" d="M0 246Q111 194 255 253T510 211V290H0"/><path fill="#053f41" d="M0 263Q120 222 247 268Q361 288 510 235V290H0"/>
+</svg>
